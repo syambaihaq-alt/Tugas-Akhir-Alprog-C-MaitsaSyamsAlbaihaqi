@@ -42,7 +42,8 @@ MULAI
     JIKA pilihan = 8, panggil isiDataContoh
   SAMPAI pilihan = 0
   Tampilkan pesan keluar
-SELESAI '''
+SELESAI
+```
 
 ## 4. Kendala dan Perbaikan
 **Kendala:** Pada versi awal, data contoh dimuat otomatis saat program mulai, sehingga jumlah data tidak pernah 0 dan kondisi "belum ada data" tidak bisa diuji.
