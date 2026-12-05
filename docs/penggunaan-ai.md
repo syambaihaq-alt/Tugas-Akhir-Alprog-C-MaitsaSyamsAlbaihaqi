@@ -27,7 +27,7 @@ program di GDB online dengan 7 kasus uji dan mencocokkan hasilnya.
   saya sendiri memenuhi syarat.
 
 ## Interaksi 2: Review dan revisi kode saya
-- **Prompt:** Mengirim kode saya dan meminta direvisi menjadi lebih baik.
+- **Prompt:** (Mengirim kode saya) Tolong revisi kode saya, lalu jelaskan kenapa terjadi.
 - **Ringkasan keluaran:** AI menemukan masalah: data contoh otomatis (kasus "belum
   ada data" tidak bisa diuji), sisa input seperti "5abc" tertinggal di buffer, program
   bisa berulang tanpa henti saat input berakhir, dan pencarian membedakan huruf besar
