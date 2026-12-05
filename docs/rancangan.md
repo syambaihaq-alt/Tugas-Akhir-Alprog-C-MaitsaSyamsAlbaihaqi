@@ -43,3 +43,17 @@ MULAI
   SAMPAI pilihan = 0
   Tampilkan pesan keluar
 SELESAI '''
+
+## 4. Kendala dan Perbaikan
+**Kendala:** Pada versi awal, data contoh dimuat otomatis saat program mulai, sehingga jumlah data tidak pernah 0 dan kondisi "belum ada data" tidak bisa diuji.
+
+**Perbaikan:** Program dimulai dengan jumlah = 0, dan data contoh dimuat lewat menu 8. Fungsi isiDataContoh juga diubah agar menambah data di akhir array dan mengecek kapasitas terlebih dahulu.
+
+Sebelum:
+
+    isiDataContoh(data, &jumlah);   // dipanggil langsung di main
+
+Sesudah:
+
+    int jumlah = 0;
+    case 8: isiDataContoh(data, &jumlah); break;
