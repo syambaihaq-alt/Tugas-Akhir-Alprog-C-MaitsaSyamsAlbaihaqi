@@ -63,5 +63,5 @@ Semua kode ada di `src/main.c`.
 ## Keterbatasan dan Sumber
 - Keterbatasan: lihat bagian Batasan di atas dan di `docs/laporan.md`.
 - Sumber: kode ditulis sendiri dengan bantuan AI untuk masukan dan revisi (rincian di
-  `docs/penggunaan-ai.md`). Hanya memakai pustaka standar C (stdio.h, stdlib.h,
-  string.h, ctype.h).
+  `docs/penggunaan-ai.md`).
+  https://share.google/3VLPsjOFBK1KF08Uf
