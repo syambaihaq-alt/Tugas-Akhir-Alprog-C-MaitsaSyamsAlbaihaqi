@@ -17,8 +17,9 @@ otomatis saat program mulai.
 "belum ada data" tidak bisa diuji.
 
 **Perubahan:**
-Sebelum:
+  Sebelum:
     isiDataContoh(data, &jumlah);   // dipanggil langsung di main
+
 Sesudah:
     int jumlah = 0;
     case 8: isiDataContoh(data, &jumlah); break;   // dimuat lewat menu
