@@ -1,11 +1,6 @@
 /*
- * Sistem Jadwal Minum Vitamin
- * Tugas Akhir Algoritma dan Pemrograman C
- *
- * Kompilasi : gcc -Wall -Wextra -std=c99 -o jadwalvitamin main.c
- * Menjalankan: ./jadwalvitamin
- */
-
+ * Sistem Jadwal Minum Vitamin *
+ 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -57,7 +52,7 @@ int bacaAngka(const char *pesan, int min, int max) {
     }
 }
 
-/* Membaca satu kata (tanpa spasi) dengan aman. */
+/* Mmbaca satu kata (tanpa spasi) dengan aman. */
 void bacaNama(const char *pesan, char *hasil) {
     printf("%s", pesan);
     if (scanf("%29s", hasil) != 1) {
