@@ -5,8 +5,8 @@
 **Kelas:** MKB 1B
 
 ## Ringkasan Masalah, Pengguna, dan Solusi
-**Masalah:** Orang yang rutin minum vitamin sering lupa apakah vitamin hari ini sudah
-diminum dan vitamin mana yang terlewat.
+**Masalah:** Terkadang mahasiswa sering lupa apakah vitamin hari ini sudah
+diminum atau belum dan vitamin mana yang terlewat.
 
 **Calon pengguna:** Mahasiswa 
 
