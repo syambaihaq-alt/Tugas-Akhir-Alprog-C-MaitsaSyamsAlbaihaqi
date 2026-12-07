@@ -65,4 +65,5 @@ Semua kode ada di `src/main.c`.
 - Keterbatasan: lihat bagian Batasan di atas dan di `docs/laporan.md`.
 - Sumber: kode ditulis sendiri dengan bantuan AI untuk masukan dan revisi (rincian di
   `docs/penggunaan-ai.md`).
-  https://share.google/3VLPsjOFBK1KF08Uf
+- Belajar Array https://youtu.be/qGBkpkw1kgk?si=CoOBhhSUBbBTRInJ
+- Searching Bahasa C https://youtu.be/hJGfbxlVM3E?si=CawCCREqmKJU3XKp
