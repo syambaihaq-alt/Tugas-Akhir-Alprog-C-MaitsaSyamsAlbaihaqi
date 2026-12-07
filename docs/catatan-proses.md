@@ -12,8 +12,10 @@ nama, karena datanya kecil (maksimal 20) dan tidak terurut berdasarkan nama.
 ## Entri 2: Coding (3-5 Desember 2026)
 **Pekerjaan:** Menulis program C pertama dengan 6 menu. Data contoh langsung dimuat
 otomatis saat program mulai.
+
 **Kendala:** Karena data contoh otomatis, jumlah data tidak pernah 0, sehingga kondisi
 "belum ada data" tidak bisa diuji.
+
 **Perubahan:**
 Sebelum:
     isiDataContoh(data, &jumlah);   // dipanggil langsung di main
