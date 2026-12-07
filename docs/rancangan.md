@@ -27,22 +27,39 @@ Contoh satu data: nama = Imboost, jam = 8, status = 0.
 
 ## 3. Pseudocode Alur Utama
 ```
+
 MULAI
-  Siapkan array vitamin (kapasitas 20), jumlah = 0
-  ULANGI
-    Tampilkan menu
-    Baca pilihan (angka 0-8); ulangi jika bukan angka atau di luar rentang
-    JIKA pilihan = 1, panggil tambahData
-    JIKA pilihan = 2, panggil tampilData
-    JIKA pilihan = 3, panggil tandaiDiminum
-    JIKA pilihan = 4, panggil cekTerlewat
-    JIKA pilihan = 5, panggil rekapKepatuhan
-    JIKA pilihan = 6, panggil urutkanJam
-    JIKA pilihan = 7, panggil cariVitamin
-    JIKA pilihan = 8, panggil isiDataContoh
-  SAMPAI pilihan = 0
-  Tampilkan pesan keluar
+    Siapkan array vitamin (kapasitas 20), jumlah = 0
+    ULANGI
+        Tampilkan menu
+        Baca pilihan (angka 0-8)
+        SELAMA pilihan bukan angka ATAU pilihan < 0 ATAU pilihan > 8 LAKUKAN
+            Tampilkan pesan error "Pilihan tidak valid"
+            Baca pilihan (angka 0-8)
+        AKHIR SELAMA
+
+        JIKA pilihan = 1 MAKA
+            panggil tambahData(vitamin, jumlah)
+        LAIN JIKA pilihan = 2 MAKA
+            panggil tampilData(vitamin, jumlah)
+        LAIN JIKA pilihan = 3 MAKA
+            panggil tandaiDiminum(vitamin, jumlah)
+        LAIN JIKA pilihan = 4 MAKA
+            panggil cekTerlewat(vitamin, jumlah)
+        LAIN JIKA pilihan = 5 MAKA
+            panggil rekapKepatuhan(vitamin, jumlah)
+        LAIN JIKA pilihan = 6 MAKA
+            panggil urutkanJam(vitamin, jumlah)
+        LAIN JIKA pilihan = 7 MAKA
+            panggil cariVitamin(vitamin, jumlah)
+        LAIN JIKA pilihan = 8 MAKA
+            panggil isiDataContoh(vitamin, jumlah)
+        AKHIR JIKA
+    SAMPAI pilihan = 0
+    
+    Tampilkan pesan keluar
 SELESAI
+
 ```
 
 ## 4. Kendala dan Perbaikan
