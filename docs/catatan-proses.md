@@ -3,8 +3,10 @@
 ## Entri 1: Perancangan (2 Desember 2026)
 **Pekerjaan:** Memilih topik sistem jadwal minum vitamin, lalu merancang struct Vitamin
 (nama, jam, status) dan daftar fungsi (tambah, tampil, tandai, cek terlewat, urutkan, cari).
+
 **Keputusan:** Memakai bubble sort untuk pengurutan dan linear search untuk pencarian
 nama, karena datanya kecil (maksimal 20) dan tidak terurut berdasarkan nama.
+
 **Perubahan:** Rancangan struct dan daftar fungsi ditulis di docs/rancangan.md.
 
 ## Entri 2: Coding (3-5 Desember 2026)
