@@ -35,3 +35,7 @@ sisa ketikan selain Enter, input ditolak dan buffer dibersihkan.
 **Pekerjaan:** Menjalankan 7 kasus uji di GDB online dan mencatat hasilnya di
 docs/pengujian.md.
 **Hasil:** semua berhasil 
+
+## Entri 5 : Mengkaji ulang (8 Desember 2026)
+**Pekerjaan:**  Melihat ulang hasil semua program beserta github saya & memperbaiki nya sebelum pengumuman.
+**Hasil:** Sudah saya lihat ulang dan perbaiki yang salah nha
