@@ -1,4 +1,4 @@
-# Usulan Masalah: Sistem Jadwal Minum Vitamin
+# Usulan Masalah
 
 ## 1. Konteks dan Pengguna
 Masalah terjadi di tempat kos saya. Pengguna program adalah saya sendiri,
