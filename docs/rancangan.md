@@ -5,9 +5,12 @@ Struct bernama Vitamin menyimpan data satu jadwal minum vitamin:
 
 | Atribut | Tipe | Keterangan |
 |---|---|---|
-| nama | teks | nama vitamin, misalnya Imboost |
+| nama | teks |  misalnya Imboost |
 | jam | angka bulat | jam minum, 0 - 23 |
-| status | angka bulat | 0 = belum diminum, 1 = sudah diminum |
+| menit | angka bulat | menit minum, 0-59 |
+| aturan minum | angka bulat | 1 = sebelumMakan, 2 = saatMakan, 3 =sesudahMakan |
+| dosis | angka bulat | 1 - 10 tablet |
+| stok vitamin | angka bulat | 0 - 500 |
 
 Semua jadwal disimpan dalam array dengan kapasitas 20 data,
 dan variabel jumlah mencatat banyaknya data yang sudah terisi.
