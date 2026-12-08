@@ -28,8 +28,8 @@ sudah lewat jadwal tetapi belum diminum.
 - Data hilang saat program ditutup
 
 ## 6. Rencana Data
-Setiap data berisi nama vitamin, jam minum, dan status (sudah/belum).
-Kapasitas 20 data, dengan 5 data contoh (simulasi).
+Setiap data berisi nama vitamin, jam juga menit minum, aturan minum, dosis tablet, dan stok.
+Kapasitas 30 data, dengan 7 data contoh (simulasi).
 
 ## 7. Rencana Sorting
 Mengurutkan jadwal dari jam paling awal menggunakan bubble sort.
