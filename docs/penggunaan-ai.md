@@ -1,18 +1,23 @@
 # Penggunaan AI
 
 Saya menggunakan AI dalam tugas ini. 
-Bantuan yang saya peroleh adalah :penjelasan maksud dari tugas project ini
-(seperti apa yang di maksud dan apa saja yang harus saya kerjakan),
-masukan terhadap kode saya sendiri, perbaikan kode berdasarkan
-masukan tersebut,cara penggunaan github dan draf format dokumen; bagian yang terpengaruh adalah kode
+Bantuan yang saya peroleh adalah :
+- penjelasan maksud dari tugas project ini
+(seperti apa yang di maksud dan apa saja yang harus saya kerjakan)
+
+- masukan terhadap kode saya sendiri,  dan perbaikan kode berdasarkan
+
+- masukan tersebut,cara penggunaan github dan draf format dokumen; bagian yang terpengaruh adalah kode
 src/main.c (validasi input, data awal kosong, pencarian tanpa membedakan huruf
 besar/kecil, fungsi rekap kepatuhan, dan bubble sort yang berhenti lebih awal) serta
 format dokumen di folder docs.
-kontribusi saya adalah : memilih topik, menulis kode
-awal (struct Vitamin, menu, fungsi tambah, tampil, tandai, cek terlewat, urutkan, dan
+
+kontribusi saya adalah : 
+- memilih topik
+- menulis kode awal (struct Vitamin, menu, fungsi tambah, tampil, tandai, cek terlewat, urutkan, dan
 cari), memilih perubahan yang diterima, menulis hasil
-pengujian, dan menulis dokumen;
-dan cara saya memeriksa hasilnya adalah menjalankan
+pengujian, dan menulis dokumen.
+- cara saya memeriksa hasilnya adalah menjalankan
 program di GDB online dengan 7 kasus uji dan mencocokkan hasilnya.
 
 ## Interaksi 1: Memahami tugas dan merancang konsep
