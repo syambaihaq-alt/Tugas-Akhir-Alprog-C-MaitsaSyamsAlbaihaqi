@@ -24,9 +24,6 @@ Semua kode ada di `src/main.c`.
 | Array of struct | `struct Vitamin data[MAKS]` | nama, jam, status (maksimal 20 data) |
 | Tambah jadwal | `tambahData` | Validasi jam 0-23, cek kapasitas penuh |
 | Tampilkan jadwal | `tampilData` | Pesan khusus jika data kosong |
-| Tandai sudah diminum | `tandaiDiminum` | Mengubah status vitamin |
-| Cek terlewat | `cekTerlewat` | Pengolahan data berdasarkan jam sekarang |
-| Rekap kepatuhan | `rekapKepatuhan` | Menghitung persentase kepatuhan |
 | Sorting | `urutkanJam` | Bubble sort berdasarkan jam |
 | Searching | `cariVitamin` | Linear search berdasarkan nama |
 | Validasi input | `bacaAngka`, `bacaNama` | Menolak angka tidak valid dan sisa input |
