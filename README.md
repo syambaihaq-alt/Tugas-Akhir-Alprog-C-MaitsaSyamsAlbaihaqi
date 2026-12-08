@@ -1,4 +1,4 @@
-# Sistem Jadwal Minum Vitamin
+# Sistem Jadwal Minum Vitamn
 
 **Nama:** Maitsa Syams Al Baihaqi
 
