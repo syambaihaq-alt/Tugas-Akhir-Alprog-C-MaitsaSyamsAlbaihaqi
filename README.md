@@ -60,7 +60,7 @@ Semua kode ada di `src/main.c`.
 - [Penggunaan AI](docs/penggunaan-ai.md)
 
 ## Video Presentasi
-[ISI LINK VIDEO SETELAH DIUNGGAH]
+https://youtu.be/w1NyIvm27cU?si=dKf_vjjWHI5qHGQj
 
 ## Keterbatasan dan Sumber
 - Keterbatasan: lihat bagian Batasan di atas dan di `docs/laporan.md`.
