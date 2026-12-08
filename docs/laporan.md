@@ -13,22 +13,22 @@ vitamin yang terlewat.
 
 ## 2. Bukti Empathize
 Saya ketika di rumah, selalu di ingatkan oleh orang tua terkait meminum vitamin. Namun, ketika
-sudah kuliah dan jauh dari orang tua. Kadang saya lupa, atay bahkan sudah tidak pernah lagi. Di karenakan selalu 
+sudah kuliah dan jauh dari orang tua. Kadang saya lupa, atau bahkan sudah tidak pernah lagi. Di karenakan selalu 
 ada kelas di pagi hari dan saya selalu sibuk menyiapkan tugas dan sebagainya. Membuat saya lupa, akan
 kewajiban nya. Saya pun memvalidasinya kembali, apa hanya saya saja yang mengalami nya? namun ternyata temen-temen 
 saya pun sama merasakan nya, karena padat nya jadwal perkuliahan.
 
 ## 3. Solusi dan Batasan
 **Solusi:** Program terminal berbahasa C dengan menu untuk menambah jadwal,
-menampilkan jadwal, menandai sudah diminum, mengecek vitamin terlewat, merekap
-kepatuhan, mengurutkan berdasarkan jam, mencari berdasarkan nama, dan memuat data
+menampilkan jadwal,merekap
+kepatuhan, mengurutkan berdasarkan jam dan menit, mencari berdasarkan nama, dan memuat data
 contoh.
 
 **Batasan:**
-- Data hanya tersimpan selama program berjalan (tidak disimpan ke file).
-- Maksimal 20 jadwal.
+- Data hanya tersimpan selama program berjalan.
+- Maksimal 30 jadwal.
 - Nama vitamin hanya satu kata (tanpa spasi).
-- Jam hanya dalam satuan jam (0-23), tanpa menit.
+- Jam hanya dalam satuan jam (0-23), beserta menit menit (0-59).
 - Tidak ada alarm otomatis dan tidak menggantikan saran tenaga kesehatan.
 
 ## 4. Rancangan Data
@@ -37,9 +37,8 @@ Data disimpan dalam array of struct:
     struct Vitamin {
         char nama[30];   // nama vitamin
         int jam;         // jam minum, 0-23
-        int status;      // 0 = belum diminum, 1 = sudah diminum
     };
-    struct Vitamin data[MAKS];   // MAKS = 20
+    struct Vitamin data[MAKS];   // MAKS = 30
     int jumlah;                  // jumlah data terisi, awalnya 0
 
 ## 5. Algoritma Utama
