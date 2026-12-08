@@ -30,38 +30,61 @@ Contoh satu data: nama = Imboost, jam = 8, status = 0.
 
 ## 3. Pseudocode Alur Utama
 ```
+KAMPUS / GLOBAL STRUKTUR:
+    Struktur Vitamin:
+        string kode_vit
+        string nama_vitamin
+        int jam_minum, menit_minum
+        string aturan_minum
+        int dosis_per_hari, sisa_stok, estimasi_hari
+        string status_stok
+END_STRUCT
 
-MULAI
-    Siapkan array vitamin (kapasitas 20), jumlah = 0
-    ULANGI
-        Tampilkan menu
-        Baca pilihan (angka 0-8)
-        SELAMA pilihan bukan angka ATAU pilihan < 0 ATAU pilihan > 8 LAKUKAN
-            Tampilkan pesan error "Pilihan tidak valid"
-            Baca pilihan (angka 0-8)
-        AKHIR SELAMA
-
-        JIKA pilihan = 1 MAKA
-            panggil tambahData(vitamin, jumlah)
-        LAIN JIKA pilihan = 2 MAKA
-            panggil tampilData(vitamin, jumlah)
-        LAIN JIKA pilihan = 3 MAKA
-            panggil tandaiDiminum(vitamin, jumlah)
-        LAIN JIKA pilihan = 4 MAKA
-            panggil cekTerlewat(vitamin, jumlah)
-        LAIN JIKA pilihan = 5 MAKA
-            panggil rekapKepatuhan(vitamin, jumlah)
-        LAIN JIKA pilihan = 6 MAKA
-            panggil urutkanJam(vitamin, jumlah)
-        LAIN JIKA pilihan = 7 MAKA
-            panggil cariVitamin(vitamin, jumlah)
-        LAIN JIKA pilihan = 8 MAKA
-            panggil isiDataContoh(vitamin, jumlah)
-        AKHIR JIKA
-    SAMPAI pilihan = 0
+FUNGSI evaluasiVitamin(pointer v):
+    JIKA v->dosis_per_hari > 0:
+        v->estimasi_hari = v->sisa_stok / v->dosis_per_hari
+    SEBALIKNYA:
+        v->estimasi_hari = 0
     
-    Tampilkan pesan keluar
-SELESAI
+    JIKA v->sisa_stok == 0:
+        v->status_stok = "HABIS"
+    SEBALIKNYA JIKA v->estimasi_hari <= 3:
+        v->status_stok = "KRITIS"
+    SEBALIKNYA JIKA v->estimasi_hari <= 7:
+        v->status_stok = "MENIPIS"
+    SEBALIKNYA:
+        v->status_stok = "AMAN"
+END_FUNGSI
+
+FUNGSI muatDataContoh(daftar[], pointer jumlah):
+    Isi 5 data awal vitamin
+    Set *jumlah = 5
+    UNTUK setiap data, panggil evaluasiVitamin()
+END_FUNGSI
+
+FUNGSI utama (main):
+    Deklarasi array Vitamin daftar_vitamin[30]
+    Deklarasi jumlah_vitamin = 0, pilihan
+    
+    Panggil muatDataContoh(daftar_vitamin, &jumlah_vitamin)
+    
+    ULANGI
+        Tampilkan Menu Utama (Pilihan 0 - 6)
+        Baca input pilihan
+        
+        SWITCH(pilihan):
+             KASUS 1: Panggil tambahVitamin()
+             KASUS 2: Panggil tampilkanVitamin()
+             KASUS 3: Panggil analisisJadwalVitamin()
+             KASUS 4: Panggil urutkanVitamin() (Selection Sort)
+             KASUS 5: Panggil cariVitamin() (Linear Search)
+             KASUS 6: Set jumlah_vitamin = 0 (Reset)
+             KASUS 0: Keluar program
+             DEFAULT: Tampilkan pesan error
+    SAMPAI pilihan == 0
+    
+    KEMBALIKAN 0
+END_PROGRAM
 
 ```
 
