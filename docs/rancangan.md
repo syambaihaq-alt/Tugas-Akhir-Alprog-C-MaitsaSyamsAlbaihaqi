@@ -12,7 +12,7 @@ Struct bernama Vitamin menyimpan data satu jadwal minum vitamin:
 | dosis | angka bulat | 1 - 10 tablet |
 | stok vitamin | angka bulat | 0 - 500 |
 
-Semua jadwal disimpan dalam array dengan kapasitas 20 data,
+Semua jadwal disimpan dalam array dengan kapasitas 30 data,
 dan variabel jumlah mencatat banyaknya data yang sudah terisi.
 
 Contoh satu data: nama = Imboost, jam = 8, status = 0.
