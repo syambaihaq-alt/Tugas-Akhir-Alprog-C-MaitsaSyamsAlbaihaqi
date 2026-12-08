@@ -1,4 +1,4 @@
-# Sistem Jadwal Minum Vitamin
+⁰# Sistem Jadwal Minum Vitamin
 
 **Nama:** Maitsa Syams Al Baihaqi
 
@@ -44,11 +44,12 @@ Semua kode ada di `src/main.c`.
   ```
 
 **Contoh penggunaan:**
-1. Ketik `8` untuk memuat 5 data contoh.
-2. Ketik `2` untuk menampilkan jadwal.
-3. Ketik `6` untuk mengurutkan berdasarkan jam.
-4. Ketik `7`, lalu nama vitamin (misalnya `zinc`) untuk mencari.
-5. Ketik `0` untuk keluar.
+1. Ketik `1` untuk menambah data vitamin.
+2. Ketik `2` untuk menampilkan semua jadwal.
+3. Ketik `3` untuk menganalisis dan stok vitamin.
+4. Ketik `4`, untuk mengurutkan jadwal vitamin.
+5. Ketik `6` untuk meriset semua data.
+6. Ketik `0` untuk keluar.
 
 ## Dokumen
 - [Usulan masalah](docs/usulan-masalah.md)
@@ -67,3 +68,4 @@ Semua kode ada di `src/main.c`.
   `docs/penggunaan-ai.md`).
 - Belajar Array https://youtu.be/qGBkpkw1kgk?si=CoOBhhSUBbBTRInJ
 - Searching Bahasa C https://youtu.be/hJGfbxlVM3E?si=CawCCREqmKJU3XKp
+- Sorting C https://youtu.be/CIl-qRH7-5I?si=RKvOWOe5t94DIbNP
