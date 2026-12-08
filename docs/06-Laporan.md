@@ -82,6 +82,6 @@ semua data sudah cukup cepat. Kompleksitasnya O(n)
 Hasil pengujian lengkap ada di docs/pengujian.md (7 kasus uji).
 
 ## 9. Kesimpulan
-Program berhasil mengelola jadwal vitamin dengan data dalam array, fungsi terpisah,
-validasi input, pengurutan, dan pencarian. Pengembangan lanjutan yang mungkin:
-menyimpan data ke file dan menambahkan jam dengan menit.
+Program Jadwal vitamin berbasis terminal bahasa C ini dibuat untuk mengatasi masalah yang saya dan teman-teman alami, yaitu mudah lupa meminum vitamin karena kesibukan kuliah dan tidak lagi diingatkan orang tua. Program ini sudah dapat menambah jadwal vitamin, menampilkan jadwal, merekap kepatuhan, mengurutkan jadwal berdasarkan jam dan menit, mencari vitamin berdasarkan nama, serta memuat data contoh. Dengan fitur tersebut, pengguna dapat melihat vitamin mana yang sudah diminum dan mana yang terlewat dengan lebih mudah.
+
+Meski begitu, program ini masih memiliki keterbatasan, yaitu data hanya tersimpan selama program berjalan, sehingga hilang saat program ditutup. Ke depannya, program dapat dikembangkan dengan penyimpanan data ke file agar jadwal tetap tersimpan, serta pengingat otomatis sesuai jam minum.
