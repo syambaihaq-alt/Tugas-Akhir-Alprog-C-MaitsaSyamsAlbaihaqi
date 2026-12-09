@@ -14,7 +14,7 @@ diminum atau belum dan vitamin mana yang terlewat.
 sudah diminum, mengecek yang terlewat, dan merekap kepatuhan.
 
 **Batasan:** Data tidak disimpan ke file (hilang saat program ditutup), maksimal 30
-jadwal, nama vitamin satu kata, jam tanpa menit, tidak ada alarm otomatis.
+jadwal, nama vitamin satu kata, jam serta menit, tidak ada alarm otomatis.
 
 ## Daftar Fitur dan Pemetaan Konsep
 Semua kode ada di `src/main.c`.
