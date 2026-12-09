@@ -13,7 +13,7 @@ diminum atau belum dan vitamin mana yang terlewat.
 **Solusi:** Program terminal berbahasa C untuk mencatat jadwal vitamin, menandai yang
 sudah diminum, mengecek yang terlewat, dan merekap kepatuhan.
 
-**Batasan:** Data tidak disimpan ke file (hilang saat program ditutup), maksimal 20
+**Batasan:** Data tidak disimpan ke file (hilang saat program ditutup), maksimal 30
 jadwal, nama vitamin satu kata, jam tanpa menit, tidak ada alarm otomatis.
 
 ## Daftar Fitur dan Pemetaan Konsep
