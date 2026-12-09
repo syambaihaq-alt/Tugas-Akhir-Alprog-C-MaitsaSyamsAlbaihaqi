@@ -61,8 +61,6 @@ menghitung persentase kepatuhan = sudah / total x 100.
 | samaTanpaKapital | Membandingkan teks tanpa membedakan huruf besar/kecil |
 | tambahData | Menambah jadwal baru (cek kapasitas penuh) |
 | tampilData | Menampilkan semua jadwal |
-| tandaiDiminum | Mengubah status menjadi sudah diminum |
-| cekTerlewat | Menampilkan vitamin yang terlewat |
 | rekapKepatuhan | Menghitung persentase kepatuhan |
 | urutkanJam | Mengurutkan jadwal dengan bubble sort |
 | cariVitamin | Mencari jadwal berdasarkan nama (linear search) |
